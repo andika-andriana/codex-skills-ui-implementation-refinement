@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Refinement"
+  short_description: "Flutter UI polish with strict Figma parity"
+  default_prompt: "Use $ui-implementation-refinement to implement Flutter UI polish that matches approved Figma and project conventions."
